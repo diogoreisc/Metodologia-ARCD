@@ -1,4 +1,4 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
 # Biblioteca de Conhecimento Aplicado (BCA)
 
@@ -6,6 +6,7 @@ Acervo geral sem limite quantitativo. Cada projeto mantém seleção própria, p
 
 ## Índice
 - [Fichas de fundamentação](fichas-de-fundamentacao.md)
+- [Referências complementares de agentes e competências](agentes-e-competencias.md)
 - [Modelo de ficha](../modelos-documentais/ficha-conhecimento.md)
 
 ## Glossário

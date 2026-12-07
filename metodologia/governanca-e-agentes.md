@@ -1,4 +1,4 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
 # Governança e agentes
 
@@ -13,7 +13,7 @@ Gerente humano: direção, autorização e aprovação. Assistente de gerência:
 | 3 Verificação | verificador, auditor de segurança | testes e conformidade |
 | 4 Operação | operador | rotinas autorizadas |
 | 5 Implantação | implantador | entrega/publicação autorizada |
-Documentador atua transversalmente. Gerente adapta competências, cria agentes e acumula funções, sem autorrevisão.
+Documentador atua transversalmente. PF-014 engenharia de contexto, PF-015 integração de agentes e PF-016 análise de desempenho e custos atuam na camada 1 e transversalmente; execução produtiva, operação e implantação seguem as respectivas camadas. Gerente adapta competências, cria agentes e acumula funções, sem autorrevisão. Consulte os [16 perfis](../agentes/README.md) e a [constituição de agentes](../agentes/constituicao-de-agentes.md). A amplitude do acervo não impõe tamanho de equipe.
 
 ## Validação ascendente
 Camada 2 recebe parecer da 1; 3 recebe da 1 e 2; 4 recebe da 1 a 3; 5 recebe da 1 a 4. Cada camada examina sua competência pertinente, com evidência objetiva. Não se exige repetição infinita: parecer é registro, não nova cadeia de execução. Reutilizar somente se requisitos, conteúdo, dependências, ambiente e riscos relevantes permanecem válidos. Nova dúvida, conflito ou falha interrompe avanço. Dispensa excepcional de parecer não essencial exige justificativa e decisão humana. Controles críticos não são dispensáveis. Aprovação formal e autorização de impacto externo permanecem humanas.
