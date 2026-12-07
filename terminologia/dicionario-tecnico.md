@@ -1,4 +1,4 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
 # Dicionário técnico
 
@@ -68,7 +68,68 @@ Vocabulário inicial em português brasileiro. Definições são sínteses metod
 | TER-060 | OpenSpec | Ferramenta de gestão de especificações e alterações. |
 | TER-061 | Spec Kit | Ferramentas de desenvolvimento orientado por especificações. |
 
+| TER-062 | Perfil funcional | Responsabilidades reutilizáveis de uma função. |
+| TER-063 | Especialização | Competências específicas de uma área. |
+| TER-064 | Competência produtiva | Capacidade demonstrável de materializar entrega. |
+| TER-065 | BCP | Biblioteca de Competências Produtivas. |
+| TER-066 | PF / AG | Perfil funcional / agente particular. |
+| TER-067 | PCT / RIC | Pacote de contexto / registro de insuficiência de contexto. |
+| TER-068 | FCI / RIA | Fluxo de colaboração e integração / registro de integração entre agentes. |
+| TER-069 | RDA / RCA / ACM | Relatório de desempenho de agentes / relatório de custos de atividades / avaliação comparativa de modelos. |
+| TER-070 | CEH | Custo por entrega homologada. |
+| TER-071 | FinOps | Gestão financeira de recursos tecnológicos. |
+| TER-072 | Observabilidade | Compreensão de funcionamento por métricas e registros. |
+| TER-073 | Engenharia de instruções (Prompt Engineering) | Elaboração e aperfeiçoamento das instruções para IA. |
+| TER-074 | Token | Unidade de representação processada por modelo. |
+| TER-075 | EAP (WBS) | Estrutura analítica do projeto: decomposição do trabalho. |
+| TER-076 | RACI | Matriz de responsabilidades; ARCD propõe E/A/V/C/I. |
+| TER-077 | UX / UI | Experiência do usuário / interface do usuário. |
+| TER-078 | WCAG | Diretrizes de acessibilidade para conteúdo web. |
+| TER-079 | SFIA | Estrutura de competências para a era da informação. |
+| TER-080 | SWEBOK | Corpo de conhecimento da engenharia de software. |
+| TER-081 | Front-end / Back-end / Full-stack | Interface / lógica de servidor / atuação integrada. |
+| TER-082 | Plugin | Componente de extensão de programa. |
+| TER-083 | Firmware | Software incorporado a dispositivo. |
+| TER-084 | Refatoração | Reorganização interna preservando comportamento esperado. |
+| TER-085 | Low-code / No-code | Desenvolvimento com pouca ou nenhuma programação textual. |
+| TER-086 | EPUB | Formato de publicação eletrônica. |
+| TER-087 | JATS | Conjunto de elementos de marcação de artigos científicos. |
+| TER-088 | XML | Linguagem extensível de marcação. |
+| TER-089 | HTML / CSS | Marcação de hipertexto / folhas de estilo. |
+| TER-090 | DOI | Identificador digital persistente. |
+| TER-091 | Índice remissivo | Entradas e localizadores de assuntos. |
+| TER-092 | CRediT | Taxonomia de funções de contribuição científica. |
+| TER-093 | PRISMA | Diretriz de relato de revisões sistemáticas. |
+| TER-094 | BPMN | Notação e modelagem de processos de negócio. |
+| TER-095 | BI | Inteligência de negócios. |
+| TER-096 | OCR | Reconhecimento óptico de caracteres. |
+| TER-097 | ETL | Extração, transformação e carga. |
+| TER-098 | Taxonomia / ontologia | Classificação organizada / representação formal de conceitos e relações. |
+| TER-099 | Dados sintéticos | Dados produzidos artificialmente. |
+| TER-100 | Proveniência | Origem e histórico de dados. |
+| TER-101 | Metadados | Informações descritivas de dados. |
+| TER-102 | Dashboard | Painel informacional. |
+| TER-103 | Regressão | Perda de comportamento anteriormente funcional. |
+| TER-104 | Rollback | Reversão controlada. |
+| TER-105 | SSDF / AI RMF / ASVS | Estrutura de desenvolvimento seguro / gestão de riscos de IA / padrão de verificação de segurança de aplicações. |
+| TER-106 | SRE | Engenharia de confiabilidade de sistemas. |
+| TER-107 | Diátaxis | Estrutura documental de tutoriais, guias, referências e explicações. |
+| TER-108 | Infraestrutura como código | Configuração de recursos por arquivos versionados. |
+| TER-109 | Georreferenciamento | Associação de dados a coordenadas espaciais. |
+| TER-110 | Reprodutibilidade | Capacidade de repetir procedimento e resultado sob condições especificadas. |
+| TER-111 | Escalonamento | Encaminhamento a autoridade competente. |
+| TER-112 | Acessibilidade metodológica | Possibilidade de adotar a metodologia sem domínio técnico prévio, com aprendizagem progressiva. |
+| TER-113 | Adoção progressiva | Incorporação gradual de práticas, conforme necessidades e riscos. |
+| TER-114 | Linha de base (Baseline) | Estado identificado de referência para comparação e mudanças. |
+| TER-115 | Ambiente de produção | Contexto real de utilização ou disponibilização de um produto. |
+| TER-116 | Ambiente de testes | Contexto isolado para verificar funcionamento. |
+| TER-117 | Kit de iniciação | Conjunto de modelos e instruções para começar ou adotar a metodologia. |
+
 ## Fontes e relações
+TER-112–117: sínteses autorais ARCD, fundamentadas em BCA-001, 002, 003, 005, 009, 015, 018, 019 e 021, conforme pertinência.
+
+Termos acrescentados: sínteses ARCD fundamentadas nas fichas BCA-010–029, 033–036 e 038–044, conforme área; consultar [referências complementares](../conhecimento-aplicado/agentes-e-competencias.md). Glossários locais detalham os usos específicos. A base YAML do dicionário continua pendente.
+
 TER-014 e TER-061: BCA-002; TER-015: BCA-001; TER-016: BCA-006; TER-017: BCA-005; TER-030 a TER-036: BCA-009; TER-055/056: BCA-008; TER-057/058: BCA-007 (verificação pendente para Urdume); TER-059: BCA-004; TER-060: BCA-003. Demais definições são sínteses preliminares da metodologia, a complementar com referências específicas.
 
 ## Glossário

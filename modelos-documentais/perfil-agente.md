@@ -1,20 +1,27 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
-# Modelo de perfil de agente
+# Modelo de perfil e configuração de agente
 
-ID AG:
-Nome e missão:
-Competências e camada:
-Entradas / contexto:
-Entregas:
-Ferramentas e permissões:
-Restrições e orçamento:
+PF (perfil reutilizável) / AG (instância particular):
+Nome, versão, situação, perfil de origem e especialização:
+Missão, camada e ciclo:
+Conhecimentos e competências (IDs BCP quando pertinentes):
+Entradas e revisões exatas / pacote de contexto:
+Procedimento e entregas:
+Ferramentas e permissões efetivas / ambiente:
+Proibições, limites de autonomia e orçamento:
 Modelo principal e alternativas:
-Critérios de qualidade:
-Validador distinto:
-Escalonamento de dúvidas ao humano:
+Registros e evidências obrigatórios (RAA):
+Indicadores, critérios de qualidade e teste de capacidade:
+Destinatários, validadores distintos e critérios de reaproveitamento:
+Escalonamento e autoridade humana:
+Referências BCA:
+Versão e revisão Git exata da metodologia:
+Histórico e observações:
+Glossário específico:
 
 ## Glossário
-- **Agente:** unidade funcional especializada.
-- **Modelo:** tecnologia de IA.
-- **Escalonamento:** encaminhamento a autoridade competente.
+- PF: perfil funcional; AG: agente constituído no projeto.
+- BCP/BCA: biblioteca de competências produtivas/de conhecimento aplicado.
+- RAA: registro de atividade do agente.
+- Escalonamento: encaminhamento à autoridade competente.
