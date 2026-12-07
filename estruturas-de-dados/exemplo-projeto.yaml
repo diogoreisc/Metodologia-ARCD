@@ -1,0 +1,23 @@
+# DOCUMENTO EM REVISÃO — exemplo fictício 0.1.0
+identificador: PRJ-EXEMPLO
+metodologia:
+  versao: "0.1.0"
+  revisao_git: null
+  situacao: exemplo_nao_homologado
+desempenho:
+  confiabilidade: 40
+  viabilidade_economica: 30
+  qualidade_documental: 30
+tarefas:
+  - identificador: TAR-001
+    titulo: Especificar busca em catalogo ficticio
+    prioridade: P2
+    situacao: especificacao
+    bloqueada: false
+    requisitos: [REQ-001]
+    dependencias: []
+    risco: baixo
+    aprovacao_humana: pendente
+requisitos:
+  - identificador: REQ-001
+    descricao: Permitir busca por titulo

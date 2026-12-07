@@ -1,0 +1,75 @@
+> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+
+# Dicionário técnico
+
+Vocabulário inicial em português brasileiro. Definições são sínteses metodológicas, não transcrições. Novos termos devem indicar fonte, área, aplicação e relações. Glossários finais de documentos devem selecionar os termos efetivamente usados; manter título original com tradução livre quando não houver edição em português. O arquivo estruturado termos.yaml é uma proposta de base automatizável; conferir equivalência antes de automatizar.
+
+| ID | Termo preferencial / referência | Definição |
+|---|---|---|
+| TER-001 | Inteligência artificial (IA) | Tecnologia computacional que realiza tarefas associadas a capacidades cognitivas. |
+| TER-002 | Agente de IA (AI agent) | Unidade funcional com instruções, competências, ferramentas e limites. |
+| TER-003 | Modelo de IA | Tecnologia que processa entradas e produz respostas. |
+| TER-004 | Provedor | Fornecedor de acesso a modelos ou serviços. |
+| TER-005 | Orquestrador (Orchestrator) | Coordena tarefas, agentes e ferramentas. |
+| TER-006 | Instrução (Prompt) | Solicitação ou comando fornecido à IA. |
+| TER-007 | Engenharia de contexto (Context engineering) | Organização de informações que orientam a atuação da IA. |
+| TER-008 | Janela de contexto (Context window) | Volume de informação considerado pelo modelo numa interação. |
+| TER-009 | Habilidade (Skill) | Conjunto reutilizável de instruções e recursos operacionais. |
+| TER-010 | Fluxo de trabalho (Workflow) | Sequência de atividades e decisões. |
+| TER-011 | Salvaguarda (Guardrail) | Restrição ou controle que delimita atuação. |
+| TER-012 | Participação humana no ciclo (Human in the loop) | Intervenção humana na avaliação e decisão. |
+| TER-013 | Alucinação (Hallucination) | Informação gerada plausível, mas incorreta ou sem fundamento. |
+| TER-014 | Desenvolvimento orientado por especificações (SDD) | Produção fundamentada em especificações verificáveis. |
+| TER-015 | Pensamento de projeto (Design Thinking) | Investigação iterativa de necessidades e soluções. |
+| TER-016 | PDCA | Ciclo planejar, executar, verificar e agir. |
+| TER-017 | Kanban | Gestão visual do fluxo e do trabalho em andamento. |
+| TER-018 | Matriz FOFA (SWOT) | Forças, oportunidades, fraquezas e ameaças. |
+| TER-019 | Cronograma de Gantt | Representação temporal de atividades e duração. |
+| TER-020 | Fluxograma | Representação de atividades e decisões. |
+| TER-021 | Requisito | Condição ou capacidade necessária e verificável. |
+| TER-022 | Especificação | Descrição organizada dos requisitos e resultados esperados. |
+| TER-023 | Critério de aceitação | Condição verificável para aceitar uma entrega. |
+| TER-024 | Validação | Avaliação técnica de conformidade e adequação. |
+| TER-025 | Aprovação | Decisão humana de aceitar ou autorizar avanço. |
+| TER-026 | Autorização | Permissão prévia de atuação delimitada. |
+| TER-027 | Homologação | Aceitação formal baseada em critérios e evidências. |
+| TER-028 | Evidência | Registro verificável que sustenta uma conclusão. |
+| TER-029 | Rastreabilidade | Capacidade de relacionar origem, decisão, tarefa e resultado. |
+| TER-030 | Repositório (Repository) | Conjunto de arquivos e histórico de versões. |
+| TER-031 | Ramificação (Branch) | Linha independente de desenvolvimento versionado. |
+| TER-032 | Solicitação de integração (Pull Request) | Proposta de incorporação de alterações. |
+| TER-033 | Registro de questão (Issue) | Registro de problema, tarefa ou proposta. |
+| TER-034 | Cópia independente (Fork) | Cópia de repositório sob outra titularidade. |
+| TER-035 | Confirmação de versão (Commit) | Registro de alterações no histórico Git. |
+| TER-036 | Git | Sistema distribuído de controle de versões. |
+| TER-037 | Markdown | Linguagem textual de marcação leve. |
+| TER-038 | YAML | Formato textual de dados estruturados. |
+| TER-039 | JSON | Formato textual de intercâmbio de dados. |
+| TER-040 | SQLite | Mecanismo relacional incorporado de banco de dados. |
+| TER-041 | Interface de programação de aplicações (API) | Contrato de comunicação entre programas. |
+| TER-042 | Fonte única de verdade (SSOT) | Origem oficial de uma informação. |
+| TER-043 | Registro de decisão arquitetural (ADR) | Registro de alternativas, decisão e justificativa técnica. |
+| TER-044 | Desenvolvimento orientado por testes (TDD) | Prática de escrever testes antes da implementação correspondente. |
+| TER-045 | Cópia de segurança (Backup) | Cópia independente destinada à recuperação. |
+| TER-046 | Resumo criptográfico (Hash) | Valor calculado a partir de conteúdo para auxiliar verificação de integridade. |
+| TER-047 | Soberania tecnológica | Capacidade de substituir ferramentas sem perder patrimônio intelectual. |
+| TER-048 | Interoperabilidade | Capacidade de sistemas diferentes trocarem informações. |
+| TER-049 | BCA | Biblioteca de Conhecimento Aplicado. |
+| TER-050 | RAA | Registro de atividade do agente. |
+| TER-051 | Estrutura de trabalho (Framework) | Conjunto reutilizável de regras, recursos e procedimentos. |
+| TER-052 | CSV | Formato tabular de valores separados por delimitador. |
+| TER-053 | SVG | Formato de gráficos vetoriais escaláveis. |
+| TER-054 | Mermaid | Linguagem textual para diagramas. |
+| TER-055 | CC BY-SA | Creative Commons Atribuição-CompartilhaIgual. |
+| TER-056 | GPL | Licença Pública Geral GNU. |
+| TER-057 | Urdume | Ferramenta citada de apoio à produção assistida por IA, ainda não homologada. |
+| TER-058 | Vibe coding | Programação por instruções em linguagem natural com forte participação de IA. |
+| TER-059 | BMAD | Estrutura de trabalho para desenvolvimento ágil assistido por agentes de IA. |
+| TER-060 | OpenSpec | Ferramenta de gestão de especificações e alterações. |
+| TER-061 | Spec Kit | Ferramentas de desenvolvimento orientado por especificações. |
+
+## Fontes e relações
+TER-014 e TER-061: BCA-002; TER-015: BCA-001; TER-016: BCA-006; TER-017: BCA-005; TER-030 a TER-036: BCA-009; TER-055/056: BCA-008; TER-057/058: BCA-007 (verificação pendente para Urdume); TER-059: BCA-004; TER-060: BCA-003. Demais definições são sínteses preliminares da metodologia, a complementar com referências específicas.
+
+## Glossário
+Este documento é o próprio glossário geral; suas entradas constituem as definições.
