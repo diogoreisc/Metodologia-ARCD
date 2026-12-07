@@ -1,4 +1,4 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
 # Especificação de requisitos
 
@@ -29,9 +29,12 @@ Entregar metodologia pública, aplicável a diversas áreas e interpretável por
 | REQ-020 | Didática | Guias em português com exemplos genéricos, fontes e glossário |
 | REQ-021 | Aplicação proporcional | Configurações simplificada, intermediária e completa sem perda de controles essenciais |
 | REQ-022 | Gestão de risco | Riscos classificados e escalonados; falha crítica impede homologação |
+| REQ-023 | Kit de iniciação simplificada | Usuário sem conhecimento prévio de Git consegue preencher o modelo de ideia, anexar documentos opcionais e utilizar a instrução autossuficiente com repositório e revisão; limitações de acesso tratadas |
+| REQ-024 | Manual de iniciação técnica e diagnóstico | Procedimentos, documentos, limites e critérios de conclusão para projetos novos, em curso e em produção; diagnóstico inicialmente somente leitura, recuperação e autorização específica de mudanças em produção |
+| REQ-025 | Adoção progressiva e proporcional | Experimento com projeto existente demonstra correspondência documental, lacunas explícitas e plano de transição aprovado, sem migração compulsória nem alteração não autorizada |
 
 ## Requisitos não funcionais
-Portabilidade, segurança, acessibilidade linguística, rastreabilidade, baixo custo de adoção, interoperabilidade, manutenção e recuperação. Metas quantitativas serão estabelecidas após linha de base experimental.
+Portabilidade, segurança, acessibilidade linguística e metodológica, rastreabilidade, baixo custo de adoção, interoperabilidade, manutenção e recuperação. Metas quantitativas serão estabelecidas após linha de base experimental.
 
 ## Verificação
 Cada requisito terá responsável, método, evidência e situação. Nesta versão todos aguardam avaliação formal; a existência do texto não equivale à homologação operacional. Alterações seguem proposta, análise de impacto, plano, tarefas, testes e decisão humana.
@@ -42,3 +45,5 @@ Cada requisito terá responsável, método, evidência e situação. Nesta vers�
 - **FOFA (SWOT):** forças, oportunidades, fraquezas e ameaças.
 - **Interoperabilidade:** capacidade de sistemas diferentes trocarem informações.
 - **Homologação:** aceitação formal.
+- **Adoção progressiva:** incorporação gradual de práticas conforme necessidades e riscos.
+- **Linha de base:** estado identificado de referência para comparação.

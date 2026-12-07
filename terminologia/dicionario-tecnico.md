@@ -118,8 +118,16 @@ Vocabulário inicial em português brasileiro. Definições são sínteses metod
 | TER-109 | Georreferenciamento | Associação de dados a coordenadas espaciais. |
 | TER-110 | Reprodutibilidade | Capacidade de repetir procedimento e resultado sob condições especificadas. |
 | TER-111 | Escalonamento | Encaminhamento a autoridade competente. |
+| TER-112 | Acessibilidade metodológica | Possibilidade de adotar a metodologia sem domínio técnico prévio, com aprendizagem progressiva. |
+| TER-113 | Adoção progressiva | Incorporação gradual de práticas, conforme necessidades e riscos. |
+| TER-114 | Linha de base (Baseline) | Estado identificado de referência para comparação e mudanças. |
+| TER-115 | Ambiente de produção | Contexto real de utilização ou disponibilização de um produto. |
+| TER-116 | Ambiente de testes | Contexto isolado para verificar funcionamento. |
+| TER-117 | Kit de iniciação | Conjunto de modelos e instruções para começar ou adotar a metodologia. |
 
 ## Fontes e relações
+TER-112–117: sínteses autorais ARCD, fundamentadas em BCA-001, 002, 003, 005, 009, 015, 018, 019 e 021, conforme pertinência.
+
 Termos acrescentados: sínteses ARCD fundamentadas nas fichas BCA-010–029, 033–036 e 038–044, conforme área; consultar [referências complementares](../conhecimento-aplicado/agentes-e-competencias.md). Glossários locais detalham os usos específicos. A base YAML do dicionário continua pendente.
 
 TER-014 e TER-061: BCA-002; TER-015: BCA-001; TER-016: BCA-006; TER-017: BCA-005; TER-030 a TER-036: BCA-009; TER-055/056: BCA-008; TER-057/058: BCA-007 (verificação pendente para Urdume); TER-059: BCA-004; TER-060: BCA-003. Demais definições são sínteses preliminares da metodologia, a complementar com referências específicas.

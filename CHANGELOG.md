@@ -7,6 +7,9 @@
 - 50 fichas de competências produtivas selecionadas, em seis grupos; demais hipóteses não publicadas.
 - Referências complementares, terminologia, modelos e regras de seleção racional.
 - Biblioteca de verificação reservada para etapa posterior. Capacidade dos agentes não homologada.
+- Princípio 11: acessibilidade metodológica; requisitos REQ-023 a REQ-025.
+- Kit de iniciação 00–06, índice e ZIP; instrução com repositório e versão; manual técnico e diagnóstico para projetos novos, em andamento e em produção.
+- Experimentação do kit prevista no plano; aprovação e homologação permanecem pendentes.
 
 ## 0.1.0 — 2026-12-07 — concepção preliminar
 - Inicialização pública da documentação, constituição, manifesto, requisitos e plano.

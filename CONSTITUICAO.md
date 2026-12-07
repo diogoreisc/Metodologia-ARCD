@@ -1,4 +1,4 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
 # Constituição da Metodologia ARCD
 
@@ -16,6 +16,7 @@ A definição do README orienta projetos de software, editoriais, arquitetura, p
 8. Governança: aprovação e autorização humanas; agentes não aprovam sua própria produção. Produção, verificação, operação e implantação exigem pareceres das camadas inferiores aplicáveis; dúvida relevante interrompe avanço. Pareceres anteriores podem ser reutilizados se requisitos, evidências e dependências permanecerem válidos.
 9. Soberania: formatos portáveis, controle de acesso, cópias de segurança independentes e recuperação testada; nenhuma assinatura ou sistema fechado pode ser condição exclusiva de leitura ou continuidade.
 10. Desempenho: priorizar confiabilidade, viabilidade econômica e qualidade documental; pesos ajustáveis não anulam controles críticos.
+11. Acessibilidade metodológica: a adoção da Metodologia ARCD deve ser possível independentemente do domínio prévio de conhecimentos técnicos, ferramentas de gestão ou sistemas de controle de versões. Devem ser disponibilizados meios simplificados de iniciação, modelos preenchíveis com instruções claras e meios técnicos de adoção, inclusive para projetos em andamento ou em produção, favorecendo a aquisição progressiva de competências. A simplificação não elimina os princípios de governança humana, especificação, rastreabilidade, segurança, validação e soberania tecnológica.
 
 ## 3. Ciclos
 Concepção: pensamento de projeto (Design Thinking), investigação, definição, ideação, prototipagem e testes, com retorno iterativo.
@@ -47,3 +48,5 @@ Preferir ferramentas existentes, formatos abertos e implantação gradual; Git, 
 - **SQLite:** mecanismo de banco de dados relacional incorporado.
 - **Homologação:** aceitação formal baseada em critérios e evidências.
 - **Ramificação (branch):** linha de desenvolvimento versionada.
+- **Acessibilidade metodológica:** possibilidade de iniciar e adotar a metodologia sem domínio técnico prévio, com aprendizagem progressiva.
+- **Adoção progressiva:** incorporação gradual de práticas segundo necessidades e riscos.
