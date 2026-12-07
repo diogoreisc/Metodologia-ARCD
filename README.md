@@ -1,10 +1,10 @@
-> **DOCUMENTO EM REVISÃO — versão preliminar 0.1.0 — 7 de dezembro de 2026.**
+> **DOCUMENTO EM REVISÃO — proposta de ampliação 0.2.0 — 7 de dezembro de 2026.**
 
 # Metodologia ARCD
 
 Metodologia de concepção, gestão, produção e evolução de projetos colaborativos entre humanos e inteligências artificiais, fundamentada em especificações verificáveis, conhecimento documentado, especialização de competências, gestão visual, governança humana, acessibilidade linguística e independência tecnológica, priorizando a confiabilidade, a viabilidade econômica e a qualidade documental.
 
-A metodologia é pública, transversal a áreas profissionais e independente de fornecedores. A autoridade decisória permanece humana. Esta versão documenta a concepção inicial; não constitui uma versão operacional homologada.
+A metodologia é pública, transversal a áreas profissionais e independente de fornecedores. A autoridade decisória permanece humana. Esta proposta amplia a concepção inicial com perfis e competências; não constitui uma versão operacional homologada.
 
 ## Leitura inicial
 
@@ -14,6 +14,8 @@ A metodologia é pública, transversal a áreas profissionais e independente de 
 - [Plano de desenvolvimento](PLANO-DE-DESENVOLVIMENTO.md)
 - [Concepção preliminar](metodologia/concepcao-preliminar.md)
 - [Governança e agentes](metodologia/governanca-e-agentes.md)
+- [Biblioteca de 16 perfis funcionais](agentes/README.md)
+- [Biblioteca de Competências Produtivas](competencias/README.md)
 - [Base estruturada e gestão visual](metodologia/base-estruturada.md)
 - [Documentação didática](documentacao-didatica/README.md)
 - [Dicionário técnico](terminologia/dicionario-tecnico.md)

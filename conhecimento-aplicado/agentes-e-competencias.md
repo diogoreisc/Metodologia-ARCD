@@ -84,6 +84,83 @@ Fichas de fundamentação autorais. Páginas institucionais consultadas em 7 dez
 
 **Contribuição e aplicação:** Métricas e registros de operações com modelos. **Vínculos:** REQ-014, REQ-015. **Limitação:** Convenções evoluem; não registrar conteúdo sensível por padrão.
 
+## BCA-026 — Skills Framework for the Information Age
+**Referência:** SFIA FOUNDATION. *Skills Framework for the Information Age [Estrutura de competências para a era da informação, tradução livre]*. Disponível em: https://sfia-online.org/pt. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Competências combináveis em tecnologia e dados; classificação ARCD é própria. **Vínculo:** competências SOF, DAD, EMP, REQ-006, REQ-020.
+
+## BCA-027 — Software Engineering Body of Knowledge (SWEBOK), v4
+**Referência:** IEEE COMPUTER SOCIETY. *Software Engineering Body of Knowledge (SWEBOK), v4 [Corpo de conhecimento da engenharia de software, tradução livre]*. Disponível em: https://www.computer.org/education/bodies-of-knowledge/software-engineering. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Construção, manutenção, qualidade e engenharia de software; adaptar ao ambiente. **Vínculo:** competências SOF, DAD, REQ-006, REQ-020.
+
+## BCA-028 — Competency Framework: The Publishing Workflow
+**Referência:** CIEP. *Competency Framework: The Publishing Workflow [Estrutura de competências: fluxo editorial, tradução livre]*. Disponível em: https://www.ciep.uk/learn-and-develop/the-ciep-competency-framework/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Distinguir etapas e competências editoriais; conferir convenções particulares. **Vínculo:** competências EDI, REQ-006, REQ-020.
+
+## BCA-029 — EPUB 3.3
+**Referência:** W3C. *EPUB 3.3 [Publicação eletrônica, tradução livre]*. Disponível em: https://www.w3.org/TR/epub-33/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Estrutura e requisitos do formato EPUB; testar versão selecionada. **Vínculo:** competências EDI, REQ-006, REQ-020.
+
+## BCA-033 — Contributor Roles Taxonomy (CRediT)
+**Referência:** NISO. *Contributor Roles Taxonomy (CRediT) [Taxonomia de funções de contribuição, tradução livre]*. Disponível em: https://credit.niso.org/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Distinguir investigação, curadoria, análise e redação; não atribuir autoria a IA. **Vínculo:** competências PES, REQ-006, REQ-020.
+
+## BCA-034 — Diretrizes de integridade científica
+**Referência:** CNPq. *Diretrizes de integridade científica*. Disponível em: https://www.gov.br/cnpq/pt-br/composicao/comissao-de-integridade/diretrizes. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Integridade, transparência e preservação de evidências; conferir regras institucionais aplicáveis. **Vínculo:** competências PES, DAD, REQ-006, REQ-020.
+
+## BCA-035 — Business Process Model and Notation (BPMN)
+**Referência:** OMG. *Business Process Model and Notation (BPMN) [Notação e modelagem de processos de negócio, tradução livre]*. Disponível em: https://www.omg.org/bpmn/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Representação padronizada de processos; diagramas não substituem validação operacional. **Vínculo:** competências EMP, SOF, REQ-006, REQ-020.
+
+## BCA-036 — Repositório institucional — gestão de processos
+**Referência:** ENAP. *Repositório institucional — gestão de processos*. Disponível em: https://repositorio.enap.gov.br/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Acervo de formação em gestão pública e processos; seleção de obra específica pendente. **Vínculo:** competências EMP, REQ-006, REQ-020.
+
+## BCA-038 — Catálogo de normas — NBR 6023 e NBR 10520
+**Referência:** ABNT. *Catálogo de normas — NBR 6023 e NBR 10520*. Disponível em: https://www.abntcatalogo.com.br/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Normalização de referências e citações; confirmar edição vigente e acesso autorizado ao texto integral. **Vínculo:** competências EDI, REQ-006, REQ-020.
+
+## BCA-039 — Journal Article Tag Suite (JATS)
+**Referência:** NATIONAL LIBRARY OF MEDICINE. *Journal Article Tag Suite (JATS) [Conjunto de elementos de marcação de artigos científicos, tradução livre]*. Disponível em: https://jats.nlm.nih.gov/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Estrutura XML de artigos e validação por esquema; selecionar versão. **Vínculo:** competências EDI, REQ-006, REQ-020.
+
+## BCA-040 — OGC Standards
+**Referência:** OPEN GEOSPATIAL CONSORTIUM. *OGC Standards [Padrões OGC, tradução livre]*. Disponível em: https://www.ogc.org/standards/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Interoperabilidade de informações geoespaciais; escolher padrão aplicável. **Vínculo:** competências SOF, REQ-006, REQ-020.
+
+## BCA-041 — Indexing resources
+**Referência:** AMERICAN SOCIETY FOR INDEXING. *Indexing resources [Recursos de indexação, tradução livre]*. Disponível em: https://www.asindexing.org/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Práticas de construção de índices; referência institucional, detalhamento pendente. **Vínculo:** competências EDI, REQ-006, REQ-020.
+
+## BCA-042 — PRISMA 2020
+**Referência:** PRISMA. *PRISMA 2020 [Itens preferenciais de relato para revisões sistemáticas e meta-análises, tradução livre]*. Disponível em: https://www.prisma-statement.org/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Transparência de relato e fluxo de seleção; não substitui metodologia ou avaliação de viés. **Vínculo:** competências PES, REQ-006, REQ-020.
+
+## BCA-043 — SKOS Simple Knowledge Organization System Reference
+**Referência:** W3C. *SKOS Simple Knowledge Organization System Reference [Referência do sistema simples de organização do conhecimento, tradução livre]*. Disponível em: https://www.w3.org/TR/skos-reference/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Vocabulários e relações conceituais; não cobre toda ontologia formal. **Vínculo:** competências DAD, REQ-006, REQ-020.
+
+## BCA-044 — Recommended Formats Statement
+**Referência:** LIBRARY OF CONGRESS. *Recommended Formats Statement [Declaração de formatos recomendados, tradução livre]*. Disponível em: https://www.loc.gov/preservation/resources/rfs/. Referência indicada para revisão bibliográfica em 7 dez. 2026.
+
+**Contribuição, aplicação e limite:** Escolha de formatos para preservação; não constitui garantia de qualidade OCR. **Vínculo:** competências DAD, REQ-006, REQ-020.
+
+A numeração BCA-030–032 e BCA-037 permanece reservada às referências propostas para áreas não selecionadas nesta rodada; não são fichas publicadas. Referências indicadas não equivalem a consulta integral ou confirmação de edição.
+
 ## Glossário
 - BCA: Biblioteca de Conhecimento Aplicado.
 - FinOps: gestão financeira de recursos tecnológicos.
